@@ -90,6 +90,22 @@ An open-source AI agent platform with 84 specialized agents, MCP integration, We
 - Pluggable skill system via npm
 - ReAct execution engine with sandboxed tools
 
+### 📄 Other — [aiyu-md2pdf](https://github.com/MN-Lizard-Team/aiyu-md2pdf)
+
+A cross-platform Node.js CLI that converts Markdown to PDF and DOCX with Mermaid diagrams and Thai/English support.
+
+<p>
+  <img src="https://img.shields.io/node/v/aiyu-md2pdf?style=flat-square&color=0D7A7A&logo=node.js&logoColor=white&labelColor=0d1117" alt="Node.js">
+  <img src="https://img.shields.io/npm/v/aiyu-md2pdf?style=flat-square&color=0D7A7A&logo=npm&labelColor=0d1117" alt="npm version">
+  <img src="https://img.shields.io/github/v/release/MN-Lizard-Team/aiyu-md2pdf?style=flat-square&color=0D7A7A&logo=github&labelColor=0d1117" alt="Latest release">
+  <img src="https://img.shields.io/badge/License-MIT-0D7A7A?style=flat-square&labelColor=0d1117" alt="License">
+</p>
+
+- Markdown to PDF + DOCX via Pandoc and XeLaTeX
+- Mermaid diagrams with Thai and English document support
+- Cross-platform CLI for Linux, macOS, and Windows
+- npm package: [aiyu-md2pdf](https://www.npmjs.com/package/aiyu-md2pdf)
+
 > More projects coming. We build what we need — and share what we build.
 
 ---
@@ -114,6 +130,7 @@ An open-source AI agent platform with 84 specialized agents, MCP integration, We
 - [Security Policy](../SECURITY.md)
 - [PromSell POS CE Issues](https://github.com/MN-Lizard-Team/promsell-pos-ce/issues)
 - [Aiyu Multi-Agent Issues](https://github.com/MN-Lizard-Team/aiyu-multi-agent/issues)
+- [aiyu-md2pdf Issues](https://github.com/MN-Lizard-Team/aiyu-md2pdf/issues)
 
 ---
 
@@ -213,4 +230,3 @@ Full-Stack Developer & Product Analyst
 <sub>Made with 🦎 by MN Lizard Team · Thailand 🇹🇭</sub>
 
 </div>
-
